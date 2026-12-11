@@ -55,6 +55,9 @@
         },
         {
           "label": "Add button for retrying when the game is over"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

@@ -55,6 +55,9 @@
         },
         {
           "label": "Voeg \"Opnieuw\"-knop toe als het spel is afgelopen"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

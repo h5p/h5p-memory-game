@@ -55,6 +55,9 @@
         },
         {
           "label": "Gomb hozzáadása az újrapróbálkozáshoz a játék végén"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

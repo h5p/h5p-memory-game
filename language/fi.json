@@ -55,6 +55,9 @@
         },
         {
           "label": "Salli Yritä uudelleen -painike pelin päätyttyä"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

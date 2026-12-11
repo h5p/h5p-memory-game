@@ -55,6 +55,9 @@
         },
         {
           "label": "Adicionar botão para tentar novamente quando o jogo acabar"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

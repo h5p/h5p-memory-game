@@ -55,6 +55,9 @@
         },
         {
           "label": "Tlačítko pro opakování pokusu o ukončení hry"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

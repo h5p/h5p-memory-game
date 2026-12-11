@@ -55,6 +55,9 @@
         },
         {
           "label": "Afegeix el botó per tornar-ho a provar quan el joc finalitzi"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

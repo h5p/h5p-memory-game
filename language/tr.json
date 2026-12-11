@@ -55,6 +55,9 @@
         },
         {
           "label": "Oyun bittiğinde yeniden başlatmak için bir buton ekleyin"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

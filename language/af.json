@@ -55,6 +55,9 @@
         },
         {
           "label": "Voeg 'n probeer weer knoppie by wanneer die spelletjie verby is"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

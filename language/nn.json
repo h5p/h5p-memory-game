@@ -55,6 +55,9 @@
         },
         {
           "label": "Legg til knapp for å prøve på nytt når spelet er over"
+        },
+        {
+          "label": "Skjul timer"
         }
       ]
     },

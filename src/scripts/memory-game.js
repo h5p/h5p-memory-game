@@ -575,7 +575,9 @@ H5P.MemoryGame = (function (EventDispatcher, $) {
 
       // Add status bar
       var $status = $('<dl class="h5p-status">'
-                      + '<dd class="h5p-time-spent"><time role="timer" datetime="PT0M0S">0:00</time><span class="h5p-memory-hidden-read">.</span></dd>'
+                      + '<dd class="' + 'h5p-time-spent' + (parameters.behaviour.hideTimer ? ' hidden' : '') + '">'
+                         + '<time role="timer" datetime="PT0M0S">0:00</time><span class="h5p-memory-hidden-read">.</span>'
+                      + '</dd>'
                       + '<dd class="h5p-card-turns">0<span class="h5p-memory-hidden-read">.</span></dd>'
                       + '</dl>').appendTo($bottom);
 
