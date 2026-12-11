@@ -55,6 +55,9 @@
         },
         {
           "label": "Aggiungi un pulsante per riprovare quanto il gioco è finito"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

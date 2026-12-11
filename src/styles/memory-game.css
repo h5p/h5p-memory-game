@@ -191,6 +191,9 @@
 .h5p-memory-game dl{
   margin-bottom:   0px;
 }
+.h5p-memory-game .h5p-status .h5p-time-spent.hidden {
+  visibility: hidden;
+}
 .h5p-memory-game .h5p-status .h5p-time-spent:before,
 .h5p-memory-game .h5p-status .h5p-card-turns:before {
   font-family: 'h5p-theme';
@@ -343,8 +346,8 @@
   border: solid 2px var(--h5p-theme-ui-base);
   box-shadow: 1px 2px 0px 0px rgba(0, 0, 0, 0.05);
   &::before {
-    content: "\e941";   
-  } 
+    content: "\e941";
+  }
   &:focus-visible {
     outline: 2px solid var(--h5p-theme-contrast-cta-white);
     outline-offset: 2px;

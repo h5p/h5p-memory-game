@@ -55,6 +55,9 @@
         },
         {
           "label": "Tilføj knap for at prøve spillet igen, når spillet er afsluttet."
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

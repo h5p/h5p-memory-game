@@ -55,6 +55,9 @@
         },
         {
           "label": "Dodaj dugme za ponovni pokušaj kada je igra gotova"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

@@ -55,6 +55,9 @@
         },
         {
           "label": "Pievienot atkārtota mēģinājuma pogu, kad spēle ir beigusies"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

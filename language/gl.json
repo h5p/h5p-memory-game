@@ -55,6 +55,9 @@
         },
         {
           "label": "Engadir botón para reintentar cando remate o xogo"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

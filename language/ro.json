@@ -55,6 +55,9 @@
         },
         {
           "label": "Adaugă buton pentru reîncercare când jocul s-a terminat"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

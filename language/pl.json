@@ -55,6 +55,9 @@
         },
         {
           "label": "Dodaj przycisk do ponawiania próby po zakończeniu gry"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

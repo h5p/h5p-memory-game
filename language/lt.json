@@ -55,6 +55,9 @@
         },
         {
           "label": "Pridėti mygtuką pakartotiniam bandymui, kai žaidimas pasibaigs"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

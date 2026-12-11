@@ -55,6 +55,9 @@
         },
         {
           "label": "Prikaži gumb za ponovitev aktivnosti po zaključku"
+        },
+        {
+          "label": "Hide timer"
         }
       ]
     },

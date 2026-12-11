@@ -115,6 +115,13 @@
         "label": "Add button for retrying when the game is over",
         "importance": "low",
         "default": true
+      },
+      {
+        "name": "hideTimer",
+        "type": "boolean",
+        "label": "Hide timer",
+        "importance": "low",
+        "default": false
       }
     ]
   },
